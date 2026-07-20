@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  * {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+::selection {
+  background-color: #c9a24b;
+  color: #16302a;
+}
+
+:focus-visible {
+  outline: 2px solid #c9a24b;
+  outline-offset: 3px;
+}
+
+.eyebrow {
+  @apply font-mono text-xs uppercase tracking-widest2 text-gold-600;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-full bg-forest-900 px-7 py-3 text-sm font-medium uppercase tracking-widest2 text-parchment transition-colors hover:bg-forest-700;
+}
+
+.btn-secondary {
+  @apply inline-flex items-center justify-center gap-2 rounded-full border border-forest-900/30 px-7 py-3 text-sm font-medium uppercase tracking-widest2 text-forest-900 transition-colors hover:border-forest-900 hover:bg-forest-900/5;
+}
+
+.btn-gold {
+  @apply inline-flex items-center justify-center gap-2 rounded-full bg-gold-500 px-7 py-3 text-sm font-medium uppercase tracking-widest2 text-forest-950 transition-colors hover:bg-gold-400;
+}
+
+.card {
+  @apply rounded-2xl border border-forest-900/10 bg-white/60 p-8 shadow-sm;
+}
